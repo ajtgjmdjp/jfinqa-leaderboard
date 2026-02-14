@@ -1,0 +1,79 @@
+{
+  "benchmark": {
+    "name": "jfinqa",
+    "version": "0.3.0",
+    "description": "Japanese Financial Numerical Reasoning QA Benchmark",
+    "total_questions": 1000,
+    "companies": 68,
+    "subtasks": {
+      "numerical_reasoning": {"total": 550, "description": "Calculate financial metrics from table data"},
+      "consistency_checking": {"total": 200, "description": "Verify internal consistency of reported figures"},
+      "temporal_reasoning": {"total": 250, "description": "Analyze trends and changes across periods"}
+    },
+    "evaluation": {
+      "match_mode": "numerical",
+      "tolerance": 0.01,
+      "setting": "zero-shot, temperature=0"
+    },
+    "urls": {
+      "github": "https://github.com/ajtgjmdjp/jfinqa",
+      "pypi": "https://pypi.org/project/jfinqa/",
+      "huggingface": "https://huggingface.co/datasets/ajtgjmdjp/jfinqa"
+    }
+  },
+  "entries": [
+    {
+      "rank": 1,
+      "model": "GPT-4o",
+      "provider": "OpenAI",
+      "overall": 87.0,
+      "numerical_reasoning": 80.2,
+      "consistency_checking": 90.5,
+      "temporal_reasoning": 99.2,
+      "correct": 870,
+      "params": "N/A",
+      "open_source": false,
+      "date": "2025-02-08"
+    },
+    {
+      "rank": 2,
+      "model": "Gemini 2.0 Flash",
+      "provider": "Google",
+      "overall": 80.4,
+      "numerical_reasoning": 86.2,
+      "consistency_checking": 83.5,
+      "temporal_reasoning": 65.2,
+      "correct": 804,
+      "params": "N/A",
+      "open_source": false,
+      "date": "2025-02-08"
+    },
+    {
+      "rank": 3,
+      "model": "GPT-4o-mini",
+      "provider": "OpenAI",
+      "overall": 67.7,
+      "numerical_reasoning": 79.3,
+      "consistency_checking": 83.5,
+      "temporal_reasoning": 29.6,
+      "correct": 677,
+      "params": "N/A",
+      "open_source": false,
+      "date": "2025-02-08"
+    },
+    {
+      "rank": 4,
+      "model": "Qwen2.5-3B-Instruct",
+      "provider": "Alibaba",
+      "overall": 39.6,
+      "numerical_reasoning": 46.4,
+      "consistency_checking": 51.0,
+      "temporal_reasoning": 15.6,
+      "correct": 396,
+      "params": "3B",
+      "open_source": true,
+      "date": "2025-02-08"
+    }
+  ],
+  "last_updated": "2026-02-14"
+}
