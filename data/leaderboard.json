@@ -6,9 +6,18 @@
     "total_questions": 1000,
     "companies": 68,
     "subtasks": {
-      "numerical_reasoning": {"total": 550, "description": "Calculate financial metrics from table data"},
-      "consistency_checking": {"total": 200, "description": "Verify internal consistency of reported figures"},
-      "temporal_reasoning": {"total": 250, "description": "Analyze trends and changes across periods"}
+      "numerical_reasoning": {
+        "total": 550,
+        "description": "Calculate financial metrics from table data"
+      },
+      "consistency_checking": {
+        "total": 200,
+        "description": "Verify internal consistency of reported figures"
+      },
+      "temporal_reasoning": {
+        "total": 250,
+        "description": "Analyze trends and changes across periods"
+      }
     },
     "evaluation": {
       "match_mode": "numerical",
@@ -37,6 +46,22 @@
     },
     {
       "rank": 2,
+      "model": "ZERO-Kin1 (Qwen2.5-3B-Instruct + QLoRA)",
+      "provider": "Community submission (745H1N)",
+      "overall": 81.6,
+      "numerical_reasoning": 75.5,
+      "consistency_checking": 94.5,
+      "temporal_reasoning": 84.8,
+      "correct": 816,
+      "params": "3B",
+      "open_source": true,
+      "fine_tuned": true,
+      "url": "https://huggingface.co/745H1N/ZERO-Kin1",
+      "submission": "https://github.com/ajtgjmdjp/jfinqa/issues/13",
+      "date": "2026-11-29"
+    },
+    {
+      "rank": 3,
       "model": "Gemini 2.0 Flash",
       "provider": "Google",
       "overall": 80.4,
@@ -49,7 +74,7 @@
       "date": "2025-02-08"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "model": "GPT-4o-mini",
       "provider": "OpenAI",
       "overall": 67.7,
@@ -62,7 +87,7 @@
       "date": "2025-02-08"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "model": "Qwen2.5-3B-Instruct",
       "provider": "Alibaba",
       "overall": 39.6,
@@ -75,5 +100,5 @@
       "date": "2025-02-08"
     }
   ],
-  "last_updated": "2026-02-14"
+  "last_updated": "2026-11-29"
 }

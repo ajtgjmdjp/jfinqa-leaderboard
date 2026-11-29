@@ -158,6 +158,16 @@
       color: var(--green);
       border: 1px solid rgba(63, 185, 80, 0.3);
     }
+    .badge-ft {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 10px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      background: rgba(210, 153, 34, 0.15);
+      color: #d29922;
+      border: 1px solid rgba(210, 153, 34, 0.35);
+    }
 
     .subtask-grid {
       display: grid;
@@ -437,9 +447,10 @@
         const rank = i + 1;
         const rankClass = rank <= 3 ? `rank-${rank}` : '';
         const oss = e.open_source ? '<span class="badge-oss">OSS</span>' : '';
+        const ft = e.fine_tuned ? '<span class="badge-ft" title="Fine-tuned on external data (self-reported provenance). Score re-computed with the official scorer.">Fine-tuned</span>' : '';
         return `<tr>
           <td class="rank ${rankClass}">${rank}</td>
-          <td><span class="model-name">${e.model}</span> ${oss}<br><span class="provider">${e.provider}</span></td>
+          <td><span class="model-name">${e.model}</span> ${oss} ${ft}<br><span class="provider">${e.provider}</span></td>
           <td class="score ${e.overall === best.overall ? 'score-best' : ''}">${e.overall.toFixed(1)}%</td>
           <td class="score ${e.numerical_reasoning === best.numerical_reasoning ? 'score-best' : ''}">${e.numerical_reasoning.toFixed(1)}%</td>
           <td class="score ${e.consistency_checking === best.consistency_checking ? 'score-best' : ''}">${e.consistency_checking.toFixed(1)}%</td>
